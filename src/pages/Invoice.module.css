@@ -1,0 +1,262 @@
+.page { min-height: 100vh; background: var(--light); padding-bottom: 60px; }
+
+.successBanner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--success);
+  color: var(--white);
+  padding: 14px 24px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.ordersList {
+  max-width: 800px;
+  margin: 40px auto 0;
+  padding: 0 24px;
+}
+
+.ordersList h2 { font-size: 1.5rem; margin-bottom: 16px; }
+
+.orderCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--white);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  box-shadow: var(--shadow);
+  font-size: 0.875rem;
+  color: var(--text);
+  transition: box-shadow 0.2s;
+}
+
+.orderCard:hover { box-shadow: var(--shadow-lg); }
+
+.orderId { font-weight: 700; color: var(--gold); }
+.orderAmt { font-weight: 700; }
+
+/* Invoice */
+.invoiceWrap {
+  max-width: 860px;
+  margin: 40px auto 0;
+  padding: 0 24px;
+}
+
+.invoice {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.invoiceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px 40px 32px;
+  background: var(--dark);
+  color: var(--white);
+}
+
+.brandInfo h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.brandInfo p { font-size: 0.82rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+
+.invoiceMeta { text-align: right; }
+
+.invoiceMeta h2 {
+  font-size: 1.6rem;
+  color: var(--gold);
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.invoiceMeta table { font-size: 0.85rem; }
+.invoiceMeta td { padding: 3px 0 3px 20px; color: rgba(255,255,255,0.7); }
+.invoiceMeta td:first-child { color: rgba(255,255,255,0.4); }
+
+.payBadge {
+  background: rgba(201,168,76,0.2);
+  color: var(--gold) !important;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.divider { height: 1px; background: rgba(0,0,0,0.06); }
+
+.addresses {
+  padding: 28px 40px;
+  font-size: 0.875rem;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.addresses h4 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.itemsTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.itemsTable thead {
+  background: var(--light);
+}
+
+.itemsTable th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.itemsTable td {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  color: var(--text);
+}
+
+.itemsTable tbody tr:last-child td { border-bottom: none; }
+.itemsTable tbody tr:hover td { background: rgba(201,168,76,0.03); }
+
+.totalsSection {
+  display: flex;
+  justify-content: flex-end;
+  padding: 24px 40px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.totals { width: 280px; display: flex; flex-direction: column; gap: 10px; }
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.grandRow {
+  font-size: 1.05rem !important;
+  font-weight: 700;
+  color: var(--text) !important;
+  padding-top: 12px;
+  border-top: 2px solid var(--gold);
+}
+
+.grandRow span { color: var(--text) !important; }
+
+.invoiceFooter {
+  background: var(--light);
+  padding: 20px 40px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.terms { margin-top: 4px; font-style: italic; }
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+  padding: 0 24px;
+  flex-wrap: wrap;
+}
+
+.printBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--dark);
+  color: var(--white);
+  border: none;
+  padding: 13px 28px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.printBtn:hover { background: var(--gold); color: var(--dark); }
+
+.shopAgainBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--white);
+  color: var(--text);
+  border: 1.5px solid rgba(0,0,0,0.12);
+  padding: 13px 28px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.shopAgainBtn:hover { border-color: var(--gold); color: var(--gold); }
+
+/* Empty */
+.empty {
+  min-height: calc(100vh - 68px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 40px;
+}
+
+.empty h2 { font-size: 1.8rem; color: var(--text); }
+
+.shopBtn {
+  background: var(--dark);
+  color: var(--white);
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.shopBtn:hover { background: var(--gold); color: var(--dark); }
+
+@media print {
+  .successBanner, .actions, .ordersList { display: none; }
+  .invoiceWrap { margin: 0; padding: 0; max-width: 100%; }
+  .invoice { box-shadow: none; border-radius: 0; }
+}
+
+@media (max-width: 600px) {
+  .invoiceHeader { flex-direction: column; gap: 20px; }
+  .invoiceMeta { text-align: left; }
+  .invoiceHeader, .addresses, .totalsSection, .invoiceFooter { padding-left: 20px; padding-right: 20px; }
+  .itemsTable th, .itemsTable td { padding: 10px 12px; }
+}
